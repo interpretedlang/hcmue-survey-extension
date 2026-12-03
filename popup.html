@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="vi">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<style>
+			body {
+				font:
+					13px system-ui,
+					sans-serif;
+				width: 360px;
+				padding: 15px;
+				margin: 0;
+				color: #18212c;
+			}
+			h1 {
+				font-size: 16px;
+				margin: 0 0 8px;
+			}
+			p {
+				color: #566170;
+				line-height: 1.5;
+			}
+			.actions {
+				display: flex;
+				gap: 8px;
+			}
+			button {
+				border: 1px solid #ccd4df;
+				border-radius: 7px;
+				background: #fff;
+				padding: 9px;
+				cursor: pointer;
+				font-weight: 600;
+			}
+			button.primary {
+				background: #1765da;
+				color: white;
+				border-color: #1765da;
+			}
+			button:disabled {
+				opacity: 0.5;
+				cursor: wait;
+			}
+			#status {
+				white-space: pre-wrap;
+				font-size: 12px;
+				max-height: 300px;
+				overflow: auto;
+				line-height: 1.55;
+				border-top: 1px solid #e4e7eb;
+				margin-top: 12px;
+				padding-top: 10px;
+				overflow-wrap: anywhere;
+			}
+			#copy {
+				margin-top: 6px;
+			}
+		</style>
+	</head>
+	<body>
+		<h1>HCMUE Survey Autofill v1.2</h1>
+		<p>
+			Điền <b>không</b> vào textarea và chọn radio cuối của từng nhóm. Không tự
+			gửi khảo sát.
+		</p>
+		<div class="actions">
+			<button class="primary" id="fill">Tự động điền</button
+			><button id="inspect">Kiểm tra form</button>
+		</div>
+		<div id="status" role="status">
+			Mở trang khảo sát đã tải xong rồi chọn thao tác.
+		</div>
+		<button id="copy" hidden>Sao chép báo cáo</button>
+		<script src="popup.js"></script>
+	</body>
+</html>

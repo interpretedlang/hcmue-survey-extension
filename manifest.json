@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "HCMUE Survey Autofill",
+  "version": "1.2.0",
+  "description": "Điền câu hỏi MUI theo từng nhóm radio, nhập không vào ô ý kiến; không tự gửi.",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "action": {
+    "default_title": "Điền khảo sát HCMUE",
+    "default_popup": "popup.html"
+  }
+}
